@@ -8,7 +8,7 @@ Dies ist der code aus mein Gist:
 ## Beispielbild
 Hier ist ein Bild aus meiner Gist-Übung:
 
-![Mein Beispielbild](https://morethandigital.info/wp-content/uploads/2017/03/10-Top-Webseiten-f%C3%BCr-gratis-lizenzfreie-Bilder.jpeg)
+![Lizenzfreies Bild](https://morethandigital.info/wp-content/uploads/2017/03/10-Top-Webseiten-f%C3%BCr-gratis-lizenzfreie-Bilder.jpeg)
 
 
 
