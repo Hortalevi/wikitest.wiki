@@ -3,7 +3,7 @@ Willkommen zum ersten Wiki Test
 
 Hier ist ein mein Gist:
 
-[Gist]("https://gist.github.com/Hortalevi/9188240892deff47878768ceffe27e35")
+[Gist](https://gist.github.com/Hortalevi/9188240892deff47878768ceffe27e35)
 
 
 <!DOCTYPE html>
