@@ -3,12 +3,7 @@ Willkommen zum ersten Wiki Test
 
 Hier ist ein mein Gist:
 
-<script src="https://gist.github.com/Hortalevi/9188240892deff47878768ceffe27e35.js"></script>
-Hier ist ein Bild aus meiner Gist-Übung:
-
-![Surftocat](https://octodex.github.com/images/surftocat.png)
-
-*Bildbeschreibung: Octocat surft auf einer Welle!*
+[]("https://gist.github.com/Hortalevi/9188240892deff47878768ceffe27e35.js")
 
 
 ```html
